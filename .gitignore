@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtualenv
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# ChromaDB vector store (local index data — too large)
+chroma_data/
+fts_data/
+
+# Pytest cache
+.pytest_cache/
+
+# Test artifacts (temporary test databases)
+test_*.db
+
+# Streamlit
+.streamlit/
+
+# Claude Code internal
+.claude/
+
+# --- Exclude unrelated projects / files ---
+AI-Data-ETL-Toolkit/
+agency-agents-zh/
+meme_factory/
+prompt_guard/
+review_monitor/
+tests/
+
+# Thesis-related files (not part of this project)
+extracted_images_paper1/
+extracted_images_paper2/
+extracted_images_thesis/
+*.docx
+*.pdf
+thesis_text.txt
+
+# Temp scripts
+build_toc.py
+check_imports.py
+check_imports2.py
+claude1.py
+create_paper1_translation.py
+create_paper2_translation.py
+fix_formulas.py
+guangzhou_mod.py
+modify_thesis.py
+render_and_insert.py
+update_table_values.py
+test_todo_manager.py
+
+# Data files (local logs, not part of the project)
+data/
+*.jsonl
+
+# Old e-commerce project files — not pdf_parser
+INTERVIEW_GUIDE.py
+RESUME.md
